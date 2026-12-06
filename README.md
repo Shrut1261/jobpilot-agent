@@ -1,3 +1,5 @@
+[Setup, inputs and validation](REPRODUCIBILITY.md)
+
 # JobPilot — an autonomous job-application agent
 
 Built for the **All Things Agentic Hackathon** (Taskmaster track).

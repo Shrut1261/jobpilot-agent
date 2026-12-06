@@ -5,3 +5,11 @@ __pycache__/
 .venv/
 venv/
 *.egg-info/
+
+__pycache__/
+.pytest_cache/
+data/
+
+__pycache__/
+.pytest_cache/
+data/
